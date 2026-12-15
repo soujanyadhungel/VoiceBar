@@ -1,0 +1,21 @@
+.build/
+.swiftpm/
+.DS_Store
+*.xcodeproj
+*.xcworkspace
+xcuserdata/
+DerivedData/
+
+# Never commit keys, certs, logs, or audio recordings
+.env
+.env.*
+*.p12
+*.pem
+*.key
+*.crt
+*.cer
+*.log
+*.wav
+*.aiff
+*.pcm
+*.m4a
